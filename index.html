@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="WildZone — L'art de la pêche haut de gamme. Équipements d'exception, sélection exclusive pour les passionnés exigeants." />
+  <title>WildZone — L'Art de la Pêche</title>
+  <noscript><style>body{opacity:1!important}</style></noscript>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,700;1,400;1,500&family=Raleway:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ══════════════════════════════════════
+       NAVIGATION
+  ══════════════════════════════════════ -->
+  <header class="nav" id="nav" role="banner">
+    <nav class="nav__inner container" aria-label="Navigation principale">
+      <a href="#hero" class="nav__logo" aria-label="WildZone — Accueil">
+        <span class="nav__logo-monogram" aria-hidden="true">WZ</span>
+        <span class="nav__logo-wordmark">WILDZONE</span>
+      </a>
+
+      <ul class="nav__menu" id="navMenu" role="menubar">
+        <li role="none"><a href="#heritage" class="nav__link" role="menuitem">L'Héritage</a></li>
+        <li role="none"><a href="#selection" class="nav__link" role="menuitem">La Sélection</a></li>
+        <li role="none"><a href="#cercle" class="nav__link" role="menuitem">Le Cercle</a></li>
+        <li role="none"><a href="#contact" class="nav__link" role="menuitem">Contact</a></li>
+      </ul>
+
+      <button class="nav__hamburger" id="navToggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="navMenu">
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ══════════════════════════════════════
+         HÉROS
+    ══════════════════════════════════════ -->
+    <section class="hero" id="hero" aria-label="Introduction WildZone">
+      <canvas class="hero__canvas" id="heroCanvas" aria-hidden="true"></canvas>
+      <div class="hero__overlay" aria-hidden="true"></div>
+
+      <div class="hero__content" id="heroContent">
+        <div class="hero__eyebrow reveal-fade">
+          <span class="hero__rule" aria-hidden="true"></span>
+          <span class="hero__badge">Établi en 1987</span>
+          <span class="hero__rule" aria-hidden="true"></span>
+        </div>
+
+        <h1 class="hero__title reveal-up">
+          Wild<em>Zone</em>
+        </h1>
+
+        <p class="hero__subtitle reveal-up delay-1">L'Art de la Pêche</p>
+
+        <blockquote class="hero__quote reveal-fade delay-2">
+          <p>"La rivière ne se trompe jamais — elle choisit toujours le meilleur chemin."</p>
+        </blockquote>
+
+        <div class="hero__actions reveal-up delay-3">
+          <a href="#selection" class="btn btn--primary">Découvrir la Collection</a>
+          <a href="#cercle" class="btn btn--outline">Rejoindre le Cercle</a>
+        </div>
+      </div>
+
+      <div class="hero__scroll-indicator" aria-hidden="true">
+        <span class="hero__scroll-label">Défiler</span>
+        <div class="hero__scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════
+         L'HÉRITAGE
+    ══════════════════════════════════════ -->
+    <section class="section heritage" id="heritage" aria-labelledby="heritage-title">
+      <div class="container">
+        <header class="section__header">
+          <span class="section__label reveal-fade">Notre Histoire</span>
+          <h2 class="section__title reveal-up" id="heritage-title">L'Héritage</h2>
+          <div class="section__divider" aria-hidden="true"></div>
+        </header>
+
+        <div class="heritage__grid">
+          <div class="heritage__text">
+            <p class="heritage__lead reveal-up">
+              Fondée au cœur des forêts bretonnes, WildZone est née d'une obsession&nbsp;:
+              forger l'équipement parfait pour ceux qui refusent le compromis.
+            </p>
+            <p class="heritage__body reveal-up delay-1">
+              Depuis 1987, notre maison sélectionne avec rigueur chaque pièce — des cannes
+              façonnées par des artisans japonais aux moulinets forgés dans les ateliers
+              scandinaves. Ici, chaque équipement est une promesse tenue à la rivière.
+            </p>
+            <p class="heritage__body reveal-up delay-2">
+              WildZone n'est pas un commerce. C'est une philosophie&nbsp;: celle du pêcheur
+              qui comprend que la qualité de l'outil est le respect rendu à la nature.
+            </p>
+            <div class="heritage__signature reveal-fade delay-3" aria-label="Signature du fondateur">
+              <span class="heritage__sig-name">Édouard Morvan</span>
+              <span class="heritage__sig-title">Fondateur, WildZone</span>
+            </div>
+          </div>
+
+          <div class="heritage__visual reveal-fade delay-1" aria-hidden="true">
+            <div class="heritage__frame">
+              <div class="heritage__frame-inner">
+                <div class="heritage__ornament"></div>
+                <span class="heritage__frame-label">Atelier — Brest, 1987</span>
+              </div>
+            </div>
+            <div class="heritage__stats" aria-label="Chiffres clés">
+              <div class="heritage__stat">
+                <span class="heritage__stat-number" data-target="37" aria-label="37 années d'excellence">0</span>
+                <span class="heritage__stat-label">Années d'excellence</span>
+              </div>
+              <div class="heritage__stat">
+                <span class="heritage__stat-number" data-target="140" aria-label="140 marques sélectionnées">0</span>
+                <span class="heritage__stat-label">Marques sélectionnées</span>
+              </div>
+              <div class="heritage__stat">
+                <span class="heritage__stat-number" data-target="12" aria-label="12 pays partenaires">0</span>
+                <span class="heritage__stat-label">Pays partenaires</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════
+         LA SÉLECTION
+    ══════════════════════════════════════ -->
+    <section class="section selection" id="selection" aria-labelledby="selection-title">
+      <div class="container">
+        <header class="section__header">
+          <span class="section__label reveal-fade">Pièces d'Exception</span>
+          <h2 class="section__title reveal-up" id="selection-title">La Sélection</h2>
+          <div class="section__divider" aria-hidden="true"></div>
+          <p class="section__subtitle reveal-up delay-1">
+            Chaque pièce est choisie avec l'exigence d'un collectionneur.
+          </p>
+        </header>
+
+        <div class="selection__filters reveal-fade" role="group" aria-label="Filtrer par catégorie">
+          <button class="filter-btn filter-btn--active" data-filter="all" aria-pressed="true">Tout</button>
+          <button class="filter-btn" data-filter="cannes" aria-pressed="false">Cannes</button>
+          <button class="filter-btn" data-filter="moulinets" aria-pressed="false">Moulinets</button>
+          <button class="filter-btn" data-filter="leurres" aria-pressed="false">Leurres</button>
+          <button class="filter-btn" data-filter="equipement" aria-pressed="false">Équipement</button>
+        </div>
+
+        <div class="selection__grid" role="list" aria-label="Produits sélectionnés">
+
+          <article class="product-card reveal-card" data-category="cannes" role="listitem">
+            <div class="product-card__badge" aria-label="Édition Limitée">Édition Limitée</div>
+            <div class="product-card__visual">
+              <div class="product-card__placeholder" data-glyph="⌁" aria-label="Canne Shirakawa XR"></div>
+            </div>
+            <div class="product-card__body">
+              <span class="product-card__origin">Japon · Artisanal</span>
+              <h3 class="product-card__name">Canne Shirakawa XR</h3>
+              <p class="product-card__desc">Carbone tressé haute densité, 14 anneaux guides en céramique SiC. La précision japonaise au service de vos eaux.</p>
+              <div class="product-card__footer">
+                <span class="product-card__price">1 890 €</span>
+                <a href="#contact" class="product-card__cta">Sur demande</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal-card" data-category="moulinets" role="listitem">
+            <div class="product-card__visual">
+              <div class="product-card__placeholder" data-glyph="◎" aria-label="Moulinet Norden Elite"></div>
+            </div>
+            <div class="product-card__body">
+              <span class="product-card__origin">Suède · Forgé main</span>
+              <h3 class="product-card__name">Moulinet Norden Elite</h3>
+              <p class="product-card__desc">Corps en titane aérospatial, 11 roulements céramique. Silence absolu, transmission parfaite.</p>
+              <div class="product-card__footer">
+                <span class="product-card__price">2 340 €</span>
+                <a href="#contact" class="product-card__cta">Sur demande</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal-card" data-category="leurres" role="listitem">
+            <div class="product-card__badge product-card__badge--gold" aria-label="Bestseller">Bestseller</div>
+            <div class="product-card__visual">
+              <div class="product-card__placeholder" data-glyph="✦" aria-label="Leurre Miroir Atlantique"></div>
+            </div>
+            <div class="product-card__body">
+              <span class="product-card__origin">France · Peint à la main</span>
+              <h3 class="product-card__name">Leurre Miroir Atlantique</h3>
+              <p class="product-card__desc">Sculpture en balsa noble, finition miroir chromée. Chaque pièce, un original. Efficacité prouvée sur les grands brochets.</p>
+              <div class="product-card__footer">
+                <span class="product-card__price">320 €</span>
+                <a href="#contact" class="product-card__cta">Sur demande</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal-card" data-category="equipement" role="listitem">
+            <div class="product-card__visual">
+              <div class="product-card__placeholder" data-glyph="▲" aria-label="Waders Highlands"></div>
+            </div>
+            <div class="product-card__body">
+              <span class="product-card__origin">Écosse · Gore-Tex Pro</span>
+              <h3 class="product-card__name">Waders Highlands</h3>
+              <p class="product-card__desc">Membrane Gore-Tex Pro 3 couches, coutures soudées thermiquement. Imperméable, respirant, conçu pour les rivières exigeantes.</p>
+              <div class="product-card__footer">
+                <span class="product-card__price">680 €</span>
+                <a href="#contact" class="product-card__cta">Sur demande</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal-card" data-category="cannes" role="listitem">
+            <div class="product-card__badge" aria-label="Nouveau">Nouveau</div>
+            <div class="product-card__visual">
+              <div class="product-card__placeholder" data-glyph="𝄞" aria-label="Canne Venezia Heritage"></div>
+            </div>
+            <div class="product-card__body">
+              <span class="product-card__origin">Italie · Bambou fendu</span>
+              <h3 class="product-card__name">Canne Venezia Heritage</h3>
+              <p class="product-card__desc">Bambou Tonkin sélectionné, ferrules en argent sterling. La tradition italienne de la mouche, réinventée.</p>
+              <div class="product-card__footer">
+                <span class="product-card__price">3 200 €</span>
+                <a href="#contact" class="product-card__cta">Sur demande</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal-card" data-category="leurres" role="listitem">
+            <div class="product-card__visual">
+              <div class="product-card__placeholder" data-glyph="❧" aria-label="Collection Mouches Victoriennes"></div>
+            </div>
+            <div class="product-card__body">
+              <span class="product-card__origin">Écosse · Plumes naturelles</span>
+              <h3 class="product-card__name">Mouches Victoriennes</h3>
+              <p class="product-card__desc">Set de 12 mouches nouées selon les traditions victoriennes. Plumes naturelles certifiées, montées sur hameçons Partridge.</p>
+              <div class="product-card__footer">
+                <span class="product-card__price">480 €</span>
+                <a href="#contact" class="product-card__cta">Sur demande</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════
+         LE CERCLE
+    ══════════════════════════════════════ -->
+    <section class="section cercle" id="cercle" aria-labelledby="cercle-title">
+      <div class="cercle__atmosphere" aria-hidden="true"></div>
+      <div class="container">
+        <header class="section__header">
+          <span class="section__label reveal-fade">Adhésion Privée</span>
+          <h2 class="section__title reveal-up" id="cercle-title">Le Cercle</h2>
+          <div class="section__divider" aria-hidden="true"></div>
+          <p class="section__subtitle reveal-up delay-1">
+            Rejoignez une communauté d'initiés. Accès prioritaire, services exclusifs, invitations privées.
+          </p>
+        </header>
+
+        <div class="cercle__grid">
+
+          <div class="membership-card reveal-card" aria-label="Niveau Visiteur">
+            <div class="membership-card__header">
+              <span class="membership-card__tier">Visiteur</span>
+              <div class="membership-card__price">
+                <span class="membership-card__amount">Gratuit</span>
+              </div>
+            </div>
+            <ul class="membership-card__perks">
+              <li class="perk perk--on">Accès à la boutique</li>
+              <li class="perk perk--on">Newsletter mensuelle</li>
+              <li class="perk perk--on">Conseils d'experts</li>
+              <li class="perk perk--off">Préventes exclusives</li>
+              <li class="perk perk--off">Ateliers privés</li>
+              <li class="perk perk--off">Service de personnalisation</li>
+            </ul>
+            <a href="#contact" class="btn btn--outline btn--full">Commencer</a>
+          </div>
+
+          <div class="membership-card membership-card--featured reveal-card delay-1" aria-label="Niveau Membre — Recommandé">
+            <div class="membership-card__crown" aria-hidden="true">◆</div>
+            <div class="membership-card__header">
+              <span class="membership-card__tier">Membre</span>
+              <div class="membership-card__price">
+                <span class="membership-card__amount">180 €</span>
+                <span class="membership-card__period">/ an</span>
+              </div>
+            </div>
+            <ul class="membership-card__perks">
+              <li class="perk perk--on">Tout du niveau Visiteur</li>
+              <li class="perk perk--on">Préventes 48h en avance</li>
+              <li class="perk perk--on">Réductions membres (−10%)</li>
+              <li class="perk perk--on">2 ateliers privés par an</li>
+              <li class="perk perk--on">Service de personnalisation</li>
+              <li class="perk perk--off">Accès Parcours Privés</li>
+            </ul>
+            <a href="#contact" class="btn btn--primary btn--full">Rejoindre</a>
+          </div>
+
+          <div class="membership-card reveal-card delay-2" aria-label="Niveau Initié">
+            <div class="membership-card__header">
+              <span class="membership-card__tier">Initié</span>
+              <div class="membership-card__price">
+                <span class="membership-card__amount">480 €</span>
+                <span class="membership-card__period">/ an</span>
+              </div>
+            </div>
+            <ul class="membership-card__perks">
+              <li class="perk perk--on">Tout du niveau Membre</li>
+              <li class="perk perk--on">Préventes illimitées</li>
+              <li class="perk perk--on">Réductions membres (−20%)</li>
+              <li class="perk perk--on">Ateliers illimités</li>
+              <li class="perk perk--on">Accès Parcours Privés</li>
+              <li class="perk perk--on">Concierge pêche dédié</li>
+            </ul>
+            <a href="#contact" class="btn btn--outline btn--full">Candidater</a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════
+         CONTACT
+    ══════════════════════════════════════ -->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <header class="section__header">
+          <span class="section__label reveal-fade">Nous Rejoindre</span>
+          <h2 class="section__title reveal-up" id="contact-title">Contact &amp; Localisation</h2>
+          <div class="section__divider" aria-hidden="true"></div>
+        </header>
+
+        <div class="contact__grid">
+          <div class="contact__info reveal-up">
+            <h3 class="contact__heading">La Maison WildZone</h3>
+            <address class="contact__address">
+              <p>12, Rue de la Rivière d'Argent</p>
+              <p>29200 Brest, Bretagne, France</p>
+            </address>
+            <div class="contact__links">
+              <a href="tel:+33298000000" class="contact__link">+33 (0)2 98 00 00 00</a>
+              <a href="mailto:contact@wildzone.fr" class="contact__link">contact@wildzone.fr</a>
+            </div>
+            <div class="contact__hours">
+              <div class="contact__hours-row">
+                <span>Lundi – Vendredi</span><span>10h – 19h</span>
+              </div>
+              <div class="contact__hours-row">
+                <span>Samedi</span><span>10h – 17h</span>
+              </div>
+              <div class="contact__hours-row">
+                <span>Dimanche</span><span>Sur rendez-vous</span>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact__form reveal-up delay-1" id="contactForm" novalidate aria-label="Formulaire de contact">
+            <div class="form-group">
+              <label for="name" class="form-label">Nom complet</label>
+              <input type="text" id="name" name="name" class="form-input" placeholder="Jean-Baptiste Morvan" required autocomplete="name" />
+            </div>
+            <div class="form-group">
+              <label for="email" class="form-label">Adresse e-mail</label>
+              <input type="email" id="email" name="email" class="form-input" placeholder="votre@email.fr" required autocomplete="email" />
+            </div>
+            <div class="form-group">
+              <label for="subject" class="form-label">Sujet</label>
+              <select id="subject" name="subject" class="form-input form-select">
+                <option value="">Choisir un sujet…</option>
+                <option value="product">Renseignement produit</option>
+                <option value="membership">Adhésion au Cercle</option>
+                <option value="custom">Personnalisation</option>
+                <option value="other">Autre</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message" class="form-label">Message</label>
+              <textarea id="message" name="message" class="form-input form-textarea" rows="4" placeholder="Votre message…" required></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--full">Envoyer le Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ══════════════════════════════════════
+       FOOTER
+  ══════════════════════════════════════ -->
+  <footer class="footer" id="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a href="#hero" class="nav__logo footer__logo" aria-label="WildZone — Retour en haut">
+            <span class="nav__logo-monogram" aria-hidden="true">WZ</span>
+            <span class="nav__logo-wordmark">WILDZONE</span>
+          </a>
+          <p class="footer__tagline">L'Art de la Pêche depuis 1987.</p>
+        </div>
+
+        <nav class="footer__nav" aria-label="Liens du pied de page">
+          <ul class="footer__links">
+            <li><a href="#heritage">L'Héritage</a></li>
+            <li><a href="#selection">La Sélection</a></li>
+            <li><a href="#cercle">Le Cercle</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer__social" aria-label="Réseaux sociaux">
+          <a href="#" class="footer__social-link" aria-label="WildZone sur Instagram">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+              <circle cx="12" cy="12" r="4"/>
+              <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+            </svg>
+          </a>
+          <a href="#" class="footer__social-link" aria-label="WildZone sur YouTube">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.54C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/>
+              <polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="currentColor" stroke="none"/>
+            </svg>
+          </a>
+          <a href="#" class="footer__social-link" aria-label="WildZone sur Facebook">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p class="footer__copy">&copy; 2024 WildZone. Tous droits réservés.</p>
+        <nav class="footer__legal" aria-label="Liens légaux">
+          <a href="#">Mentions légales</a>
+          <a href="#">Confidentialité</a>
+          <a href="#">CGV</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
